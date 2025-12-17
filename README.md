@@ -48,27 +48,29 @@ This separation between detection and decision logic reflects real-world CV syst
 * Head orientation estimation (camera-facing vs away)
 * Rule-based attention scoring system
 * Visual feedback with live attention score
+* Head orientation estimation using facial landmark geometry
+* Proxy-based eye attention estimation (beginner level heuristic)
 
 ---
 
 ## Attention Scoring Logic
 
-```python
 def attention_score(head, eyes, face):
     score = 0
     if head == "forward":
         score += 40
     if eyes == "on_screen":
         score += 40
-    if face == "neutral_or_positive":
+    if face == "present":
         score += 20
     return score
-```
+
 
 ### Notes
 
 * The scoring weights are **heuristic** and chosen for demonstration purposes
-* Eye and facial expression states are currently **placeholders**
+* Eye state is inferred indirectly using head orientation as a proxy rather than explicit gaze estimation.
+* Facial expression analysis is not performed; face presence is used as a minimal engagement indicator.
 * The architecture allows easy replacement with real detectors
 
 ---
