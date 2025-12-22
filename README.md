@@ -74,7 +74,7 @@ def attention_score(head, eyes, face):
 * Eye state is inferred indirectly using head orientation as a proxy rather than explicit gaze estimation.
 * Facial expression analysis is not performed; face presence is used as a minimal engagement indicator.
 * The architecture allows easy replacement with real detectors
-
+* Heuristic rules are used to maintain explainability and real-time performance without requiring labeled data.
 ---
 
 
@@ -105,7 +105,7 @@ numpy
 
 * Camera access must not be used by other applications (Zoom, Teams, Chrome, etc.)
 * Threshold values (e.g., head pose estimation) are **experimentally determined** and may vary depending on camera setup
-* Heuristic rules are used to maintain explainability and real-time performance without requiring labeled data.
+
 ---
 
 ## Future Improvements
