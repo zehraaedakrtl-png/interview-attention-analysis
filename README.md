@@ -1,6 +1,8 @@
 # Interview Attention Analysis
+This repository presents a baseline heuristic approach for real-time attention estimation.
 
 Real-time attention and engagement analysis using computer vision techniques.
+
 This project demonstrates how facial orientation and basic behavioral cues can be fused into a single **attention score** during interview or meeting scenarios.
 
 > **Field:** Computer Vision / Image Processing
@@ -103,7 +105,7 @@ numpy
 
 * Camera access must not be used by other applications (Zoom, Teams, Chrome, etc.)
 * Threshold values (e.g., head pose estimation) are **experimentally determined** and may vary depending on camera setup
-
+* Heuristic rules are used to maintain explainability and real-time performance without requiring labeled data.
 ---
 
 ## Future Improvements
