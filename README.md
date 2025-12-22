@@ -1,4 +1,5 @@
-# Interview Attention Analysis
+# Attention Analysis Baseline
+
 This repository presents a baseline heuristic approach for real-time attention estimation.
 
 Real-time attention and engagement analysis using computer vision techniques.
